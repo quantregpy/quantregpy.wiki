@@ -10,3 +10,5 @@ Stylistic choices are translations we make that are very much a matter of opinio
 * `x%*%y` -> `np.matmul(x,y)`
 * `qnorm(p)` -> `scipy.stats.norm.ppf(p)`
 * `dnorm(x0)` -> `scipy.stats.norm.pdf(x0)`
+* `pnorm(q)` -> `scipy.stats.norm.cdf(q)`
+* `*t(x)` -> `scipy.stats.t.*(x)`
